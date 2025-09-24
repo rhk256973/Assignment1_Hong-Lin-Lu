@@ -1,0 +1,581 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 50;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C187A8A82E81CF6900B052CD /* TravelJournalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C187A8A72E81CF6900B052CD /* TravelJournalApp.swift */; };
+		C187A8AA2E81CF6900B052CD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C187A8A92E81CF6900B052CD /* ContentView.swift */; };
+		C187A8AC2E81CF6B00B052CD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C187A8AB2E81CF6B00B052CD /* Assets.xcassets */; };
+		C187A8AF2E81CF6B00B052CD /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C187A8AE2E81CF6B00B052CD /* Preview Assets.xcassets */; };
+		C187A8BA2E81CF6B00B052CD /* TravelJournalTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C187A8B92E81CF6B00B052CD /* TravelJournalTests.swift */; };
+		C187A8C52E81CF6B00B052CD /* TravelJournalUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C187A8C42E81CF6B00B052CD /* TravelJournalUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C187A8B62E81CF6B00B052CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C187A89C2E81CF6900B052CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C187A8A32E81CF6900B052CD;
+			remoteInfo = TravelJournal;
+		};
+		C187A8C12E81CF6B00B052CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C187A89C2E81CF6900B052CD /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C187A8A32E81CF6900B052CD;
+			remoteInfo = TravelJournal;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C187A8A42E81CF6900B052CD /* TravelJournal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TravelJournal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C187A8A72E81CF6900B052CD /* TravelJournalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TravelJournalApp.swift; sourceTree = "<group>"; };
+		C187A8A92E81CF6900B052CD /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		C187A8AB2E81CF6B00B052CD /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C187A8AE2E81CF6B00B052CD /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		C187A8B02E81CF6B00B052CD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C187A8B52E81CF6B00B052CD /* TravelJournalTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TravelJournalTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C187A8B92E81CF6B00B052CD /* TravelJournalTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TravelJournalTests.swift; sourceTree = "<group>"; };
+		C187A8BB2E81CF6B00B052CD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C187A8C02E81CF6B00B052CD /* TravelJournalUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TravelJournalUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C187A8C42E81CF6B00B052CD /* TravelJournalUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TravelJournalUITests.swift; sourceTree = "<group>"; };
+		C187A8C62E81CF6B00B052CD /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		C187A8D22E83227800B052CD /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C187A8A12E81CF6900B052CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C187A8B22E81CF6B00B052CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C187A8BD2E81CF6B00B052CD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C187A89B2E81CF6900B052CD = {
+			isa = PBXGroup;
+			children = (
+				C187A8D22E83227800B052CD /* README.md */,
+				C187A8A62E81CF6900B052CD /* TravelJournal */,
+				C187A8B82E81CF6B00B052CD /* TravelJournalTests */,
+				C187A8C32E81CF6B00B052CD /* TravelJournalUITests */,
+				C187A8A52E81CF6900B052CD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C187A8A52E81CF6900B052CD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C187A8A42E81CF6900B052CD /* TravelJournal.app */,
+				C187A8B52E81CF6B00B052CD /* TravelJournalTests.xctest */,
+				C187A8C02E81CF6B00B052CD /* TravelJournalUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C187A8A62E81CF6900B052CD /* TravelJournal */ = {
+			isa = PBXGroup;
+			children = (
+				C187A8A72E81CF6900B052CD /* TravelJournalApp.swift */,
+				C187A8A92E81CF6900B052CD /* ContentView.swift */,
+				C187A8AB2E81CF6B00B052CD /* Assets.xcassets */,
+				C187A8B02E81CF6B00B052CD /* Info.plist */,
+				C187A8AD2E81CF6B00B052CD /* Preview Content */,
+			);
+			path = TravelJournal;
+			sourceTree = "<group>";
+		};
+		C187A8AD2E81CF6B00B052CD /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				C187A8AE2E81CF6B00B052CD /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		C187A8B82E81CF6B00B052CD /* TravelJournalTests */ = {
+			isa = PBXGroup;
+			children = (
+				C187A8B92E81CF6B00B052CD /* TravelJournalTests.swift */,
+				C187A8BB2E81CF6B00B052CD /* Info.plist */,
+			);
+			path = TravelJournalTests;
+			sourceTree = "<group>";
+		};
+		C187A8C32E81CF6B00B052CD /* TravelJournalUITests */ = {
+			isa = PBXGroup;
+			children = (
+				C187A8C42E81CF6B00B052CD /* TravelJournalUITests.swift */,
+				C187A8C62E81CF6B00B052CD /* Info.plist */,
+			);
+			path = TravelJournalUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C187A8A32E81CF6900B052CD /* TravelJournal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C187A8C92E81CF6B00B052CD /* Build configuration list for PBXNativeTarget "TravelJournal" */;
+			buildPhases = (
+				C187A8A02E81CF6900B052CD /* Sources */,
+				C187A8A12E81CF6900B052CD /* Frameworks */,
+				C187A8A22E81CF6900B052CD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TravelJournal;
+			productName = TravelJournal;
+			productReference = C187A8A42E81CF6900B052CD /* TravelJournal.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C187A8B42E81CF6B00B052CD /* TravelJournalTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C187A8CC2E81CF6B00B052CD /* Build configuration list for PBXNativeTarget "TravelJournalTests" */;
+			buildPhases = (
+				C187A8B12E81CF6B00B052CD /* Sources */,
+				C187A8B22E81CF6B00B052CD /* Frameworks */,
+				C187A8B32E81CF6B00B052CD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C187A8B72E81CF6B00B052CD /* PBXTargetDependency */,
+			);
+			name = TravelJournalTests;
+			productName = TravelJournalTests;
+			productReference = C187A8B52E81CF6B00B052CD /* TravelJournalTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C187A8BF2E81CF6B00B052CD /* TravelJournalUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C187A8CF2E81CF6B00B052CD /* Build configuration list for PBXNativeTarget "TravelJournalUITests" */;
+			buildPhases = (
+				C187A8BC2E81CF6B00B052CD /* Sources */,
+				C187A8BD2E81CF6B00B052CD /* Frameworks */,
+				C187A8BE2E81CF6B00B052CD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C187A8C22E81CF6B00B052CD /* PBXTargetDependency */,
+			);
+			name = TravelJournalUITests;
+			productName = TravelJournalUITests;
+			productReference = C187A8C02E81CF6B00B052CD /* TravelJournalUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C187A89C2E81CF6900B052CD /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1250;
+				LastUpgradeCheck = 1250;
+				TargetAttributes = {
+					C187A8A32E81CF6900B052CD = {
+						CreatedOnToolsVersion = 12.5.1;
+					};
+					C187A8B42E81CF6B00B052CD = {
+						CreatedOnToolsVersion = 12.5.1;
+						TestTargetID = C187A8A32E81CF6900B052CD;
+					};
+					C187A8BF2E81CF6B00B052CD = {
+						CreatedOnToolsVersion = 12.5.1;
+						TestTargetID = C187A8A32E81CF6900B052CD;
+					};
+				};
+			};
+			buildConfigurationList = C187A89F2E81CF6900B052CD /* Build configuration list for PBXProject "TravelJournal" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C187A89B2E81CF6900B052CD;
+			productRefGroup = C187A8A52E81CF6900B052CD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C187A8A32E81CF6900B052CD /* TravelJournal */,
+				C187A8B42E81CF6B00B052CD /* TravelJournalTests */,
+				C187A8BF2E81CF6B00B052CD /* TravelJournalUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C187A8A22E81CF6900B052CD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C187A8AF2E81CF6B00B052CD /* Preview Assets.xcassets in Resources */,
+				C187A8AC2E81CF6B00B052CD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C187A8B32E81CF6B00B052CD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C187A8BE2E81CF6B00B052CD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C187A8A02E81CF6900B052CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C187A8AA2E81CF6900B052CD /* ContentView.swift in Sources */,
+				C187A8A82E81CF6900B052CD /* TravelJournalApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C187A8B12E81CF6B00B052CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C187A8BA2E81CF6B00B052CD /* TravelJournalTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C187A8BC2E81CF6B00B052CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C187A8C52E81CF6B00B052CD /* TravelJournalUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C187A8B72E81CF6B00B052CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C187A8A32E81CF6900B052CD /* TravelJournal */;
+			targetProxy = C187A8B62E81CF6B00B052CD /* PBXContainerItemProxy */;
+		};
+		C187A8C22E81CF6B00B052CD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C187A8A32E81CF6900B052CD /* TravelJournal */;
+			targetProxy = C187A8C12E81CF6B00B052CD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C187A8C72E81CF6B00B052CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C187A8C82E81CF6B00B052CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C187A8CA2E81CF6B00B052CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"TravelJournal/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = TravelJournal/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TravelJournal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C187A8CB2E81CF6B00B052CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"TravelJournal/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = TravelJournal/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TravelJournal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C187A8CD2E81CF6B00B052CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = TravelJournalTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TravelJournalTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TravelJournal.app/TravelJournal";
+			};
+			name = Debug;
+		};
+		C187A8CE2E81CF6B00B052CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = TravelJournalTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TravelJournalTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TravelJournal.app/TravelJournal";
+			};
+			name = Release;
+		};
+		C187A8D02E81CF6B00B052CD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = TravelJournalUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TravelJournalUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TravelJournal;
+			};
+			name = Debug;
+		};
+		C187A8D12E81CF6B00B052CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = TravelJournalUITests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.TravelJournalUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TravelJournal;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C187A89F2E81CF6900B052CD /* Build configuration list for PBXProject "TravelJournal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C187A8C72E81CF6B00B052CD /* Debug */,
+				C187A8C82E81CF6B00B052CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C187A8C92E81CF6B00B052CD /* Build configuration list for PBXNativeTarget "TravelJournal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C187A8CA2E81CF6B00B052CD /* Debug */,
+				C187A8CB2E81CF6B00B052CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C187A8CC2E81CF6B00B052CD /* Build configuration list for PBXNativeTarget "TravelJournalTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C187A8CD2E81CF6B00B052CD /* Debug */,
+				C187A8CE2E81CF6B00B052CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C187A8CF2E81CF6B00B052CD /* Build configuration list for PBXNativeTarget "TravelJournalUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C187A8D02E81CF6B00B052CD /* Debug */,
+				C187A8D12E81CF6B00B052CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C187A89C2E81CF6900B052CD /* Project object */;
+}
